@@ -1,6 +1,6 @@
 # Commercial Licensing & Enterprise SDK — Project ONEIRIS
 
-**Copyright © 2026 Austin Rutan (`rutanaus000@gmail.com`). All Commercial Rights Reserved.**
+**Copyright © 2026 Austin Rutan (`austin@oneiris.app`). All Commercial Rights Reserved.**
 
 Project ONEIRIS is free for **academic, university, VA/non-profit, and personal non-commercial research** under our [Non-Commercial Academic & Research License](LICENSE).
 
@@ -48,4 +48,6 @@ Any **commercial entity** (smartwatch/smart-ring manufacturers, wearable EEG/sle
 
 *(All modules are research & general-wellness algorithms; clinical diagnostic claims require partner-led regulatory clearance.)*
 
-**Contact:** Austin Rutan — `rutanaus000@gmail.com`
+**Contact:** Austin Rutan — `austin@oneiris.app`
+
+**Live Commercial Portal & Zero-Login C99 Verification:** https://enterprise.oneiris.app
